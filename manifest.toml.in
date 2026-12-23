@@ -21,6 +21,9 @@ legacy_product_codes = [
 ]
 extra_locales = { lut-US = "lut" }
 
+[package]
+license = "LGPL-3.0-only"
+
 [package.speller]
 name = "@GLANGUAGE@"
 version = "@SPELLERVERSION@"
